@@ -1,0 +1,16 @@
+.btn-pink {
+	display: inline-block;
+	background-color: rgb(182, 113, 101);
+	color: white;
+	padding: 15px 20px;
+	border-radius: 4px;
+	font-family: 'Playfair Display', sans-serif;
+	font-weight: 400;
+	font-size: 15px;
+	transition: background-color 0.2s;
+}
+
+.btn-pink:hover {
+	background-color: rgb(199, 147, 107);
+	color: white;
+}
